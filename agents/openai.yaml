@@ -1,0 +1,14 @@
+interface:
+  display_name: Motion Reels Studio
+  short_description: Reel ideas, timed scripts and motion direction
+  default_prompt: Use $create-motion-reels to create three distinct Reel ideas for
+    my product and develop the strongest into a timed script and motion storyboard.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
